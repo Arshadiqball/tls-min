@@ -1,0 +1,7 @@
+{
+  "options": [
+    "TLSv1.2",
+    "TLSv1.3"
+  ],
+  "chosen": "TLSv1.2"
+}
